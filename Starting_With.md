@@ -30,4 +30,4 @@ App is portable in mind, so there is no further installation needed.
 
 ## UI
 
-[Previous](Home.md) | [Next](Character.md)
+[Previous](Home) | [Next](Character)

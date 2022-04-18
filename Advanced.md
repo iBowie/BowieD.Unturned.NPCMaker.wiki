@@ -7,11 +7,11 @@ You can't have two different assets with similar IDs in one ID Space.
 
 | Asset type                 | ID Space             |
 | -------------------------- | -------------------- |
-| [Character](Character.md)  | Object               |
-| [Dialogue](Dialogue.md)    | NPC                  |
-| [Vendor](Vendor.md)        | NPC                  |
-| [Quest](Quest.md)          | NPC, [Flags](#flags) |
-| [Currency](Currency.md)    | *none*               |
+| [Character](Character)     | Object               |
+| [Dialogue](Dialogue)       | NPC                  |
+| [Vendor](Vendor)           | NPC                  |
+| [Quest](Quest)             | NPC, [Flags](#flags) |
+| [Currency](Currency)       | *none*               |
 
 ## Flags
 
@@ -19,4 +19,4 @@ You can't have two different assets with similar IDs in one ID Space.
 
 Spawnpoint is set in DevKit within the game. To teleport player to spawnpoint or to spawn a vehicle on it you have to specify ID of a spawnpoint that you set inside of DevKit.
 
-[Previous (Quests)](Quest.md)
+[Previous (Quests)](Quest)

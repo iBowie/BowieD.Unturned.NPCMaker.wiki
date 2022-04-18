@@ -2,9 +2,9 @@
 
 ## What is vendor?
 
-Vendor is an asset that allows you to create custom item/vehicle shops that are accessed via [NPCs](Character.md). 
+Vendor is an asset that allows you to create custom item/vehicle shops that are accessed via [NPCs](Character). 
 
-They are usually opened by a response in [dialogues](Dialogue.md).
+They are usually opened by a response in [dialogues](Dialogue).
 
 Each vendor contains buying items and selling items.
 
@@ -26,6 +26,6 @@ Forces game to display elements of a vendor in order you set in app, instead of 
 
 ### Currency GUID
 
-Sets [currency](Currency.md) of a vendor. If no [currency](Currency.md) is set then experience will be used as currency.
+Sets [currency](Currency) of a vendor. If no [currency](Currency) is set then experience will be used as currency.
 
-[Previous](Dialogue.md) | [Next](Currency.md)
+[Previous](Dialogue) | [Next](Currency)
